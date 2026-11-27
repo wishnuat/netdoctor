@@ -1,5 +1,8 @@
 # Netdoctor
 
+> **Archived: Netdoctor is now part of [Slowpoke](https://github.com/wishnuat/slowpoke)**, which answers "why is my PC
+> *or* my internet slow?" in one tray app. The network diagnosis below lives on there, unchanged, as `src-tauri/src/net/`.
+
 [![CI](https://github.com/wishnuat/netdoctor/actions/workflows/ci.yml/badge.svg)](https://github.com/wishnuat/netdoctor/actions/workflows/ci.yml)
 
 **"Why is my internet slow?" Netdoctor answers in one sentence and points at the broken link: your Wi-Fi, your
